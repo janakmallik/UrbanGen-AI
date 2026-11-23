@@ -51,3 +51,10 @@ tmp/
 # Personal learning notes - untracked by design
 CONCEPTS.md
 Py_Commits.md
+commit_history.txt
+# Local scratch scripts
+check_schema.py
+count_night_res.py
+get_remaining_numbers.py
+inspect_summary.py
+project_structure.txt

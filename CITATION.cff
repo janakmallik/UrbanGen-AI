@@ -1,12 +1,36 @@
 cff-version: 1.2.0
-message: "If you use these models, samples, or results, please cite this repository by its release tag."
-title: "UrbanGen-AI: Class-Conditional Generative Models for Urban Scene Augmentation"
+message: "If you use the research findings, generated samples, or experimental models described in the paper, please cite the preprint listed under preferred-citation. To cite the UrbanGen-AI software itself, cite the specific repository release you used."
+title: "UrbanGen-AI: Evaluating Generative Models for Urban Scene Augmentation"
+type: software
 authors:
   - family-names: "Mallik"
     given-names: "Janak"
+    orcid: "https://orcid.org/0009-0000-0424-0229"
 repository-code: "https://github.com/janakmallik/UrbanGen-AI"
 license: MIT
-type: software
+version: "v1.0.0-paper"
+date-released: "2026-11-23"
+abstract: "A research project exploring class-conditional generative models and synthetic data augmentation for urban scene understanding. Contains code for conditional VAE, CycleGAN, Stable Diffusion Img2Img, and depth-conditioned ControlNet experiments, along with evaluation scripts, diagnostic toolkits, and dataset provenance records."
+keywords:
+  - Urban Scene Understanding
+  - Generative Models
+  - Synthetic Data Augmentation
+  - Computer Vision
+  - BDD100K
+  - CycleGAN
+
+preferred-citation:
+  type: generic
+  title: "CycleGAN-Based Nighttime Augmentation for BDD100K Urban Scene Classification: Residential Recall Gains and Daytime Costs"
+  authors:
+    - family-names: "Mallik"
+      given-names: "Janak"
+      orcid: "https://orcid.org/0009-0000-0424-0229"
+  year: 2026
+  month: 11
+  status: preprint
+  doi: "10.5281/zenodo.24455196"
+  url: "https://doi.org/10.5281/zenodo.24455196"
 
 references:
   - type: conference-paper

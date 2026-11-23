@@ -12,20 +12,30 @@ It is a **separate project** from [UrbanMind-AI](https://github.com/janakmallik/
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/janakmallik/UrbanGen-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/janakmallik/UrbanGen-AI/actions/workflows/ci.yml)
 
+## Preprint
+
+**CycleGAN-Based Nighttime Augmentation for BDD100K Urban Scene Classification: Residential Recall Gains and Daytime Costs**
+
+DOI: [10.5281/zenodo.24455196](https://doi.org/10.5281/zenodo.24455196)
+
+PDF: [`paper/UrbanGen-AI_preprint_v1.0_2026-11-23.pdf`](paper/UrbanGen-AI_preprint_v1.0_2026-11-23.pdf)
 ---
 
 ## The research question
 
-> **Do class-conditional generative models trained from scratch on BDD100K produce synthetic residential images that measurably improve residential recall on the real BDD100K test set — and does any generative family beat conventional augmentation?**
+> **Do generative models trained or adapted on BDD100K produce synthetic nighttime residential images that measurably improve nighttime residential recall on the real BDD100K test set — and does any generative approach outperform conventional photometric augmentation?**
 
-The project tested three generative approaches:
-1. **cVAE from scratch** (negative result)
-2. **Stable Diffusion Img2Img** (failed structural preservation)
-3. **CycleGAN from scratch** (successful structural preservation)
+The project tested four generative approaches:
+1. **cVAE from scratch** (class-conditional; negative result)
+2. **Stable Diffusion Img2Img** (pretrained; failed structural preservation)
+3. **CycleGAN from scratch** (unpaired domain translation; successful structural preservation)
+4. **Depth ControlNet** (pretrained; pilot failed visual gate)
+
+Only CycleGAN produced images that entered the downstream classifier experiments.
 
 ## Project status
 
-**v1.0.0-final** — Research pilot. Closed as a single-seed study.
+**v1.0.0-paper** — Research pilot. Closed as a single-seed study. Preprint published on Zenodo (DOI: [10.5281/zenodo.24455196](https://doi.org/10.5281/zenodo.24455196)).
 
 The project's central research question — whether synthetic urban data improves downstream recognition — has a partial answer: **yes, for nighttime residential recall specifically, at a documented cost to daytime precision.**
 
@@ -320,13 +330,30 @@ MIT — see [LICENSE](LICENSE).
 
 ## Citation
 
+If you use the research findings, please cite the preprint:
+
 ``````bibtex
-@software{urbangen_2026,
-  title   = {UrbanGen-AI: Evaluating Synthetic Day-to-Night Image Translation for Urban Scene Classification},
+@misc{mallik2026cyclegan,
+  title         = {CycleGAN-Based Nighttime Augmentation for {BDD100K} Urban Scene Classification: Residential Recall Gains and Daytime Costs},
+  author        = {Mallik, Janak},
+  year          = {2026},
+  month         = nov,
+  doi           = {10.5281/zenodo.24455196},
+  url           = {https://doi.org/10.5281/zenodo.24455196},
+  note          = {Preprint}
+}
+``````
+
+If you use the UrbanGen-AI software or its diagnostic tools, please cite:
+
+``````bibtex
+@software{mallik2026urbangen,
+  title   = {UrbanGen-AI: Evaluating Generative Models for Urban Scene Augmentation},
   author  = {Mallik, Janak},
   year    = {2026},
   url     = {https://github.com/janakmallik/UrbanGen-AI},
-  note    = {Release v1.0.0-paper. Consumes BDD100K splits from UrbanMind-AI v0.10.0-week10-calibration}
+  version = {v1.0.0-paper},
+  note    = {Consumes BDD100K splits from UrbanMind-AI v0.10.0-week10-calibration}
 }
 ``````
 
