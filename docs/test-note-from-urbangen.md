@@ -1,7 +1,9 @@
 ---
-title: "Six episodes of evaluation bugs, and how external references caught every one: Lessons from UrbanGen-AI"
+title: "test-note-from-urbangen: Six episodes of evaluation bugs, and how external references caught every one: Lessons from UrbanGen-AI"
 date: 2025-11-02
-summary: "Six episodes of evaluation bugs, and how external references caught every one. Six episodes of evaluation bugs, and how external references caught every one. Six episodes of evaluation bugs, and how external references caught every one."
+summary: "test-note-from-urbangen: Six episodes of evaluation bugs, and how external references caught every one. Six episodes of evaluation bugs, and how external references caught every one. Six episodes of evaluation bugs, and how external references caught every one."
+author: Janak Mallik
+state: publish
 ---
 
 # Lessons from UrbanGen-AI 11
